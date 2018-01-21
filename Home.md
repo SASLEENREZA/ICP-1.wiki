@@ -25,15 +25,15 @@ https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(57).png
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(59).png
 
 ### Brackets
- 
+https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(60).png
 
 ### Ionic
 
 
-###Node
+### Node and NPM
 
 
-### NPM
+
 
 
 
