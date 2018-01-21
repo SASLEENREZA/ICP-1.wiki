@@ -5,6 +5,10 @@ This ICP deals with the installation of all the tools. The following screenshots
 ### GITHUB
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(1).png
 
+### GitHub Desktop
+https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(6).png
+
+
 ### GIT Shell
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(5).png
 
