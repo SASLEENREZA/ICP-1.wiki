@@ -72,7 +72,10 @@ https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
 
 
 ### Node and NPM
-https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(53).png
+* Node.js is an open-source, cross-platform JavaScript run-time environment for executing JavaScript code server-side. Historically, JavaScript was used primarily for client-side scripting, in which scripts written in JavaScript are embedded in a webpage's HTML, to be run client-side by a JavaScript engine in the user's web browser. Node.js enables JavaScript to be used for server-side scripting, and runs scripts server-side to produce dynamic web page content before the page is sent to the user's web browser.
+* NPM (Node Package Manager) is a package manager for the JavaScript programming language. It is the default package manager for the JavaScript runtime environment Node.js. It consists of a command line client, also called npm, and an online database of public and paid-for private packages, called the npm registry. The registry is accessed via the client, and the available packages can be browsed and searched via the npm website.
+* Download the versions of NodeJS and NPM subject to your system specifications from their official websites and run the following commands in command prompt to check the installed versions.
+![screenshot 53](https://user-images.githubusercontent.com/35543680/35295315-713dac0e-003e-11e8-80db-4cf6252ef2c7.png)
 
 
 
