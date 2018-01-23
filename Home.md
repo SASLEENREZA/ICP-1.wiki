@@ -57,6 +57,8 @@ https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
 
 
 ### Brackets
+* Brackets is an open-source editor written in HTML, CSS, and JavaScript with a primary focus on web development. It was created by Adobe Systems and is currently maintained on GitHub.
+* Open the Brackets official website and download the latest version of the Brackets. After installation, you can start editing HTML documents
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(60).png
 
 
