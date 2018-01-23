@@ -3,6 +3,7 @@ Welcome to the ICP-1 wiki!
 This ICP deals with the installation of all the tools. The following screenshots are taken after each installation is done.
 
 ### GitHub
+Visit GitHub official website and sign up for a new account with an e-mail. After signing up, you can work with your GitHub account.
 ![screenshot 1](https://user-images.githubusercontent.com/35543680/35291211-446e7034-0032-11e8-84a9-6ef333e6fb7d.png)
 
 
