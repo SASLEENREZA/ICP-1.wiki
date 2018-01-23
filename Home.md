@@ -22,16 +22,22 @@ This ICP deals with the installation of all the tools. The following screenshots
 * You can create a new repository, add a local repository, clone a repository from web and push it back to GitHub.
 ![screenshot 7](https://user-images.githubusercontent.com/35543680/35292954-bfc94b64-0037-11e8-9a75-540be45ffd65.png)
 
+
+
 ### GIT Shell
 * Shell is a native Windows command line which allows you to interface with underlying GIT program.
 ![screenshot 5](https://user-images.githubusercontent.com/35543680/35293319-f6654aaa-0038-11e8-8dda-5b627eb3971d.png)
 
+
+
 ### ZenHub Plugin
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
 
+
+
 ### Creately
 * Creately is a online diagram software to draw flowcharts, UMLs, mindmaps, network diagrams, wire frames etc
-https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(42).png
+![screenshot 5](https://user-images.githubusercontent.com/35543680/35293319-f6654aaa-0038-11e8-8dda-5b627eb3971d.png)
 * You can create new projects, edit existing projects and draw various types of diagrams
 ![screenshot 64](https://user-images.githubusercontent.com/35543680/35293791-62eedbc2-003a-11e8-8f6f-a9a5ae9bd03a.png)
 
