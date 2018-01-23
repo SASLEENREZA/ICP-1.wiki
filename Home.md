@@ -17,8 +17,10 @@ This ICP deals with the installation of all the tools. The following screenshots
 
 
 ### GitHub Desktop
-https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(6).png
-https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(7).png
+* GitHub Desktop works in simple collaboration with GitHub and your desktop.
+![screenshot 6](https://user-images.githubusercontent.com/35543680/35292944-bc6858fc-0037-11e8-96f3-3ffeeb878a95.png)
+* You can create a new repository, add a local repository, clone a repository from web and push it back to GitHub.
+![screenshot 7](https://user-images.githubusercontent.com/35543680/35292954-bfc94b64-0037-11e8-9a75-540be45ffd65.png)
 
 ### GIT Shell
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(5).png
