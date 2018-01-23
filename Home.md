@@ -30,6 +30,7 @@ This ICP deals with the installation of all the tools. The following screenshots
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
 
 ### Creately
+* Creately is a online diagram software to draw flowcharts, UMLs, mindmaps, network diagrams, wire frames etc
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(42).png
 
 ### WebStorm
