@@ -2,7 +2,7 @@ Welcome to the ICP-1 wiki!
 
 This ICP deals with the installation of all the tools. The following screenshots are taken after each installation is done.
 
-### GITHUB
+### GitHub
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(1).png
 
 ### GitHub Desktop
