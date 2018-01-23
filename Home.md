@@ -30,6 +30,7 @@ This ICP deals with the installation of all the tools. The following screenshots
 
 
 ## ZenHub Plugin
+* ZenHub is the only project management tool that integrates natively within GitHub's user interface
 ![](https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(65).png)
 
 
