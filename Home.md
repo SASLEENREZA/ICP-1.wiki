@@ -41,20 +41,30 @@ https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
 * You can create new projects, edit existing projects and draw various types of diagrams
 ![screenshot 64](https://user-images.githubusercontent.com/35543680/35293791-62eedbc2-003a-11e8-8f6f-a9a5ae9bd03a.png)
 
+
+
 ### WebStorm
 * WebStorm is a cross-platform IDE primarily for web, JavaScript and TypeScript development by JetBrain's. Many of JetBrain's other IDEs include the feature set of WebStorm via plugins.
-
-
 ![screenshot 57](https://user-images.githubusercontent.com/35543680/35294145-7b5a20d0-003b-11e8-8cea-c2477b058d17.png)
 
+
+
 ### Android Studio
-https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(59).png
+* Android Studio is the official integrated development environment (IDE) for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specifically for Android development. It is available for download on Windows, macOS and Linux based operating systems.
+* Make sure Java is already installed on your PC and then install Android Studio based on your system specifications. After installation, you can start a new project, open an existing project, import etc
+![screenshot 59](https://user-images.githubusercontent.com/35543680/35294349-f37bac50-003b-11e8-9f71-239188895634.png)
+
+
 
 ### Brackets
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(60).png
 
+
+
 ### Ionic
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(55).png
+
+
 
 ### Node and NPM
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(53).png
