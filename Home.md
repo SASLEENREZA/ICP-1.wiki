@@ -30,8 +30,7 @@ This ICP deals with the installation of all the tools. The following screenshots
 
 
 ## ZenHub Plugin
-https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
-
+![](https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(65).png)
 
 
 ## Creately
