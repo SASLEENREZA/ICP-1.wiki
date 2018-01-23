@@ -37,7 +37,7 @@ https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
 
 ### Creately
 * Creately is a online diagram software to draw flowcharts, UMLs, mindmaps, network diagrams, wire frames etc
-![screenshot 5](https://user-images.githubusercontent.com/35543680/35293319-f6654aaa-0038-11e8-8dda-5b627eb3971d.png)
+![screenshot 42](https://user-images.githubusercontent.com/35543680/35294000-1341e708-003b-11e8-89e7-1a02d7e7c423.png)
 * You can create new projects, edit existing projects and draw various types of diagrams
 ![screenshot 64](https://user-images.githubusercontent.com/35543680/35293791-62eedbc2-003a-11e8-8f6f-a9a5ae9bd03a.png)
 
