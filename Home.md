@@ -12,6 +12,8 @@ This ICP deals with the installation of all the tools. The following screenshots
 * GitHub is a web-based software development platform. It is mostly used for computer code. 
 * Visit GitHub official website and sign up for a new account with an e-mail. After signing up, you can start working with your GitHub account.
 ![screenshot 1](https://user-images.githubusercontent.com/35543680/35291211-446e7034-0032-11e8-84a9-6ef333e6fb7d.png)
+![screenshot 62](https://user-images.githubusercontent.com/35543680/35292552-78315c20-0036-11e8-9d38-11c38ca9c5a1.png)
+
 
 
 ### GitHub Desktop
