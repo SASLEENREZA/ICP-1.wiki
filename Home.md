@@ -1,14 +1,14 @@
 **Welcome to the In-Class Programming-1 wiki page!**
 
-## Name : SASLEEN REZA SHAIK;
+### Name : SASLEEN REZA SHAIK;
   ID   : 34
-##  Technical Partner : Prathyusha Sree Nomula;
+### Technical Partner : Prathyusha Sree Nomula;
   ID   : 22;
   Wiki link : 
 
 This ICP deals with the installation of all the tools. The following screenshots are taken after each installation is done.
 
-### GitHub
+## GitHub
 * GitHub is a web-based software development platform. It is mostly used for computer code. 
 * Visit GitHub official website and sign up for a new account with an e-mail. After signing up, you can start working with your GitHub account.
 ![screenshot 63](https://user-images.githubusercontent.com/35543680/35292628-b33d4dc4-0036-11e8-8b7d-6646cd575021.png)
