@@ -1,9 +1,9 @@
 **Welcome to the In-Class Programming-1 wiki page!**
 
-* Name : SASLEEN REZA SHAIK
+* Name : SASLEEN REZA SHAIK;
   ID   : 34
-* Technical Partner : Prathyusha Sree Nomula
-  ID   : 22
+* Technical Partner : Prathyusha Sree Nomula;
+  ID   : 22;
   Wiki link : 
 
 This ICP deals with the installation of all the tools. The following screenshots are taken after each installation is done.
