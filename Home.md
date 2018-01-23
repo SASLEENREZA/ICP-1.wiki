@@ -64,6 +64,8 @@ https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
 
 
 ### Ionic
+* CLI stands for Command Line Interface. Ionic is a complete open-source SDK for hybrid mobile app development. The original version was built on top of AngularJS and Apache Cordova. The more recent releases, known as Ionic 2 or simply "Ionic", are built on Angular
+* It can be installed in the system by typing 'npm install -g cordova ionic' in the command prompt after installing node js and node packet manager(npm)
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(55).png
 
 
