@@ -23,7 +23,8 @@ This ICP deals with the installation of all the tools. The following screenshots
 ![screenshot 7](https://user-images.githubusercontent.com/35543680/35292954-bfc94b64-0037-11e8-9a75-540be45ffd65.png)
 
 ### GIT Shell
-https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(5).png
+* Shell is a native Windows command line which allows you to interface with underlying GIT program.
+![screenshot 5](https://user-images.githubusercontent.com/35543680/35293319-f6654aaa-0038-11e8-8dda-5b627eb3971d.png)
 
 ### ZenHub Plugin
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
