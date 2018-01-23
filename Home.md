@@ -42,7 +42,10 @@ https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(33).png
 ![screenshot 64](https://user-images.githubusercontent.com/35543680/35293791-62eedbc2-003a-11e8-8f6f-a9a5ae9bd03a.png)
 
 ### WebStorm
-https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(57).png
+* WebStorm is a cross-platform IDE primarily for web, JavaScript and TypeScript development by JetBrain's. Many of JetBrain's other IDEs include the feature set of WebStorm via plugins.
+
+
+![screenshot 57](https://user-images.githubusercontent.com/35543680/35294145-7b5a20d0-003b-11e8-8cea-c2477b058d17.png)
 
 ### Android Studio
 https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(59).png
