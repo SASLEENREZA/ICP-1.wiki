@@ -2,7 +2,7 @@
 
 ## Name : SASLEEN REZA SHAIK;
   ID   : 34
-#  Technical Partner : Prathyusha Sree Nomula;
+##  Technical Partner : Prathyusha Sree Nomula;
   ID   : 22;
   Wiki link : 
 
