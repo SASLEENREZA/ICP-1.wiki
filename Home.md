@@ -7,7 +7,7 @@
   Wiki link : 
 
 This ICP deals with the installation of all the tools. The following screenshots are taken after each installation is done.
-
+![](https://github.com/SASLEENREZA/ICP-1/blob/master/Screenshot%20(1).png)
 ## GitHub
 * GitHub is a web-based software development platform. It is mostly used for computer code. 
 * Visit GitHub official website and sign up for a new account with an e-mail. After signing up, you can start working with your GitHub account.
