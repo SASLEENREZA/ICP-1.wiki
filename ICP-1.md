@@ -4,7 +4,7 @@
   ID   : 35
 ### Technical Partner : Prathyusha Sree Nomula;
   ID   : 22;
-  * Wiki link : 
+  * Wiki link : https://github.com/Prathyushanomula/ASE/wiki
 
 This ICP deals with the installation of all the tools. The following screenshots are taken after each installation is done.
 ## GitHub
